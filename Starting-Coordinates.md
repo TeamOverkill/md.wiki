@@ -1,4 +1,5 @@
 Format:
+
     number of atoms
         Molecule   atom    atomindex    coords    vel     
     box dimensions
