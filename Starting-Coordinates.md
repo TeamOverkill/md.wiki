@@ -1,6 +1,6 @@
 Format:
-
-    Molecule   atom    atomindex    coords    vel     
+    number of atoms
+        Molecule   atom    atomindex    coords    vel     
     box dimensions
     
     bonds
