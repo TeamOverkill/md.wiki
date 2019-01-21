@@ -1,9 +1,9 @@
 Format:
+
     Molecule   atom    atomindex    coords    vel     
     box dimensions
     
     bonds
-
 
 Example:
 
