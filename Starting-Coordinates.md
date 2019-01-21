@@ -1,5 +1,6 @@
 Format:
 
+    random text, t=time
     number of atoms
         Molecule   atom    atomindex    coords    vel     
     box dimensions
