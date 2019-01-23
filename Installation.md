@@ -1,3 +1,3 @@
-## Libraries:
+## Non-Standard libraries:
 * Eigen
 * OpenMP
