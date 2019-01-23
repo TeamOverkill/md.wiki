@@ -1,3 +1,3 @@
-# Libraries:
-Eigen
-OpenMP
+## Libraries:
+* Eigen
+* OpenMP
