@@ -1,5 +1,3 @@
-Libraries:
-
+# Libraries:
 Eigen
-
 OpenMP
