@@ -34,9 +34,8 @@ The parameter file contains the bonds and angles, the format is:
 
 Where atom2 is the central atom. Example:
 
-    #Bonds
     1 2
     2 3
-    #Angles
     1 2 3
+
 Use \# for comments.
