@@ -28,8 +28,15 @@ Example:
 The parameter file contains the bonds and angles, the format is:
 
     #Bonds
+    atom1 atom2
+    18 20
+    #Angles
+    atom1 atom2 atom3
+
+Where atom2 is the central atom. Example:
+
+    #Bonds
     1 2
     2 3
-    18 20
     #Angles
     1 2 3
