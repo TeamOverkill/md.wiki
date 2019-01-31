@@ -27,10 +27,9 @@ Example:
 ## Parameter File
 The parameter file contains the bonds and angles, the format is:
 
-    #Bonds
+    #Bonds, always between two atoms
     atom1 atom2
-    18 20
-    #Angles
+    #Angles, always between three atoms
     atom1 atom2 atom3
 
 Where atom2 is the central atom. Example:
