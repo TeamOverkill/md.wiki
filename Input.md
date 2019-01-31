@@ -40,3 +40,4 @@ Where atom2 is the central atom. Example:
     2 3
     #Angles
     1 2 3
+Use \# foor comments.
