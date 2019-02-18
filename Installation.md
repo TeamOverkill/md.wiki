@@ -1,3 +1,3 @@
 ## Non-Standard libraries:
 * Eigen
-* OpenMP
+* OpenMP (brew install libomp if you're using Clang)
